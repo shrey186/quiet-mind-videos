@@ -1,0 +1,964 @@
+1
+00:00:00,000 --> 00:00:02,602
+Most of your friends have more friends
+
+2
+00:00:02,602 --> 00:00:03,554
+than you do.
+
+3
+00:00:03,974 --> 00:00:05,616
+That's not an insult.
+
+4
+00:00:05,616 --> 00:00:06,983
+It's mathematics.
+
+5
+00:00:07,403 --> 00:00:09,472
+And it might be the reason that
+
+6
+00:00:09,472 --> 00:00:11,541
+tonight, scrolling in the dark,
+
+7
+00:00:11,541 --> 00:00:13,792
+it feels like everyone is living a
+
+8
+00:00:13,792 --> 00:00:15,252
+bigger life than you.
+
+9
+00:00:15,672 --> 00:00:16,722
+A dinner here.
+
+10
+00:00:16,722 --> 00:00:17,896
+A concert there.
+
+11
+00:00:17,896 --> 00:00:19,873
+A group photo you weren't in.
+
+12
+00:00:20,293 --> 00:00:21,884
+By the end of this video,
+
+13
+00:00:21,884 --> 00:00:24,328
+you'll know exactly why your phone keeps
+
+14
+00:00:24,328 --> 00:00:25,920
+showing you that picture,
+
+15
+00:00:25,920 --> 00:00:27,795
+and why it is almost never the
+
+16
+00:00:27,795 --> 00:00:28,477
+true one.
+
+17
+00:00:28,897 --> 00:00:30,574
+Because in 1991,
+
+18
+00:00:30,574 --> 00:00:34,545
+a sociologist proved that this feeling has
+
+19
+00:00:34,545 --> 00:00:35,516
+a cause.
+
+20
+00:00:35,936 --> 00:00:37,203
+And years later,
+
+21
+00:00:37,203 --> 00:00:40,204
+scientists at Harvard used that same cause
+
+22
+00:00:40,204 --> 00:00:42,137
+to see an epidemic coming,
+
+23
+00:00:42,137 --> 00:00:44,004
+before anyone else could.
+
+24
+00:00:44,904 --> 00:00:46,343
+Let's start with you.
+
+25
+00:00:46,763 --> 00:00:49,072
+It's Saturday. Around ten at night.
+
+26
+00:00:49,072 --> 00:00:50,470
+You're on the couch,
+
+27
+00:00:50,470 --> 00:00:51,989
+and the room is quiet,
+
+28
+00:00:51,989 --> 00:00:54,177
+except for the hum of the fridge.
+
+29
+00:00:54,597 --> 00:00:56,141
+You open your phone.
+
+30
+00:00:56,141 --> 00:00:57,954
+One story. Then another.
+
+31
+00:00:57,954 --> 00:00:59,028
+Then another.
+
+32
+00:00:59,448 --> 00:01:00,949
+Friends on a rooftop.
+
+33
+00:01:00,949 --> 00:01:02,449
+Friends at a wedding.
+
+34
+00:01:02,449 --> 00:01:04,263
+Two people you introduced,
+
+35
+00:01:04,263 --> 00:01:06,701
+now laughing at a table without you.
+
+36
+00:01:07,121 --> 00:01:08,033
+And a small,
+
+37
+00:01:08,033 --> 00:01:09,432
+familiar voice says:
+
+38
+00:01:09,432 --> 00:01:11,379
+everyone else figured it out.
+
+39
+00:01:11,379 --> 00:01:13,386
+Everyone else has more people.
+
+40
+00:01:13,386 --> 00:01:14,846
+Everyone else is out.
+
+41
+00:01:15,266 --> 00:01:16,579
+You've felt this.
+
+42
+00:01:16,579 --> 00:01:18,089
+Almost everyone has.
+
+43
+00:01:18,509 --> 00:01:20,339
+And the usual advice is:
+
+44
+00:01:20,339 --> 00:01:22,372
+it's just a highlight reel.
+
+45
+00:01:22,372 --> 00:01:23,592
+Stop comparing.
+
+46
+00:01:24,012 --> 00:01:26,048
+But that advice misses something.
+
+47
+00:01:26,048 --> 00:01:28,537
+Because part of what you're feeling isn't
+
+48
+00:01:28,537 --> 00:01:29,781
+an illusion at all.
+
+49
+00:01:29,781 --> 00:01:31,025
+Part of it is true.
+
+50
+00:01:31,925 --> 00:01:35,155
+In 1991, a sociologist named Scott Feld
+
+51
+00:01:35,155 --> 00:01:38,078
+published a paper with a title that
+
+52
+00:01:38,078 --> 00:01:39,769
+sounds like a joke.
+
+53
+00:01:39,769 --> 00:01:42,999
+Why your friends have more friends than
+
+54
+00:01:42,999 --> 00:01:43,768
+you do.
+
+55
+00:01:44,188 --> 00:01:45,519
+It wasn't a joke.
+
+56
+00:01:45,519 --> 00:01:46,716
+It was a proof.
+
+57
+00:01:47,136 --> 00:01:48,949
+Picture a small party.
+
+58
+00:01:48,949 --> 00:01:49,964
+Ten people.
+
+59
+00:01:50,384 --> 00:01:52,023
+Nine of them are ordinary.
+
+60
+00:01:52,023 --> 00:01:54,058
+They each know a couple of people
+
+61
+00:01:54,058 --> 00:01:54,906
+in the room.
+
+62
+00:01:55,326 --> 00:01:56,221
+One of them,
+
+63
+00:01:56,221 --> 00:01:57,236
+call her Maya,
+
+64
+00:01:57,236 --> 00:01:58,311
+knows everyone.
+
+65
+00:01:58,731 --> 00:02:01,158
+Now ask each guest to list their
+
+66
+00:02:01,158 --> 00:02:04,208
+Each quiet guest appears on two or three.
+
+67
+00:02:04,208 --> 00:02:06,774
+Each quiet guest appears on two or
+
+68
+00:02:07,194 --> 00:02:09,466
+So when anyone looks at their own
+
+69
+00:02:09,466 --> 00:02:11,486
+circle, who keeps showing up?
+
+70
+00:02:11,486 --> 00:02:14,453
+Maya. The most connected person gets counted
+
+71
+00:02:14,453 --> 00:02:15,715
+again, and again,
+
+72
+00:02:15,715 --> 00:02:16,536
+and again.
+
+73
+00:02:16,956 --> 00:02:18,787
+When you look at your friends,
+
+74
+00:02:18,787 --> 00:02:20,674
+you are not looking at a random
+
+75
+00:02:20,674 --> 00:02:21,784
+sample of people.
+
+76
+00:02:21,784 --> 00:02:24,171
+You're looking at a sample tilted toward
+
+77
+00:02:24,171 --> 00:02:25,669
+the most connected ones.
+
+78
+00:02:26,089 --> 00:02:28,012
+That's the friendship paradox.
+
+79
+00:02:28,012 --> 00:02:30,634
+On average, your friends have more friends
+
+80
+00:02:30,634 --> 00:02:32,440
+than you. And it shows up in
+
+81
+00:02:32,440 --> 00:02:35,296
+almost every network where it's been measured.
+
+82
+00:02:35,715 --> 00:02:37,204
+In twenty seventeen,
+
+83
+00:02:37,204 --> 00:02:39,988
+a study of nearly forty thousand Twitter
+
+84
+00:02:39,988 --> 00:02:43,095
+users found that about ninety-four percent of
+
+85
+00:02:43,095 --> 00:02:45,944
+them had fewer friends than their friends
+
+86
+00:02:45,944 --> 00:02:47,174
+did, on average.
+
+87
+00:02:47,594 --> 00:02:50,726
+Ninety-four percent. Nearly everyone is the less
+
+88
+00:02:50,726 --> 00:02:53,429
+popular one, from where they're standing.
+
+89
+00:02:53,849 --> 00:02:55,705
+But here's what most people miss.
+
+90
+00:02:55,705 --> 00:02:57,613
+If nearly everyone feels this way,
+
+91
+00:02:57,613 --> 00:02:59,675
+then the feeling can't be telling you
+
+92
+00:02:59,675 --> 00:03:02,666
+It's telling you something about where you're standing.
+
+93
+00:03:02,666 --> 00:03:05,141
+It's telling you something about where you're
+
+94
+00:03:06,041 --> 00:03:08,345
+And this is where the story turns.
+
+95
+00:03:08,345 --> 00:03:10,773
+Because the same math that makes you
+
+96
+00:03:10,773 --> 00:03:13,201
+feel small turned out to be powerful
+
+97
+00:03:13,201 --> 00:03:15,131
+enough to predict a disease.
+
+98
+00:03:15,551 --> 00:03:18,054
+A new flu was spreading around the world.
+
+99
+00:03:18,054 --> 00:03:20,158
+A new flu was spreading around the
+
+100
+00:03:20,578 --> 00:03:22,557
+At Harvard, two researchers,
+
+101
+00:03:22,557 --> 00:03:25,111
+Nicholas Christakis and James Fowler,
+
+102
+00:03:25,111 --> 00:03:26,834
+tried something strange.
+
+103
+00:03:27,254 --> 00:03:29,877
+They picked a random group of students.
+
+104
+00:03:29,877 --> 00:03:32,125
+Then they asked each one a simple
+
+105
+00:03:32,125 --> 00:03:33,811
+question. Name a friend.
+
+106
+00:03:34,231 --> 00:03:37,295
+Those named friends became a second group.
+
+107
+00:03:37,295 --> 00:03:39,473
+Same campus. Same flu season.
+
+108
+00:03:39,473 --> 00:03:42,400
+And the researchers watched both groups.
+
+109
+00:03:42,820 --> 00:03:44,650
+The friends got sick first.
+
+110
+00:03:44,650 --> 00:03:47,272
+About two weeks before the random group.
+
+111
+00:03:47,692 --> 00:03:49,645
+Why? Because the friends were,
+
+112
+00:03:49,645 --> 00:03:51,420
+on average, more connected.
+
+113
+00:03:51,420 --> 00:03:53,195
+More people. More hallways.
+
+114
+00:03:53,195 --> 00:03:55,680
+More handshakes. They sat closer to the
+
+115
+00:03:55,680 --> 00:03:56,923
+centre of the web,
+
+116
+00:03:56,923 --> 00:03:59,586
+so whatever was moving through the network
+
+117
+00:03:59,586 --> 00:04:00,888
+reached them first.
+
+118
+00:04:01,308 --> 00:04:03,268
+Think about what that means.
+
+119
+00:04:03,268 --> 00:04:05,672
+The people in your feed aren't just
+
+120
+00:04:05,672 --> 00:04:08,582
+more popular. They're closer to the centre,
+
+121
+00:04:08,582 --> 00:04:10,732
+where everything arrives early.
+
+122
+00:04:10,732 --> 00:04:12,313
+The parties. The news.
+
+123
+00:04:12,313 --> 00:04:14,084
+The invitations. And yes,
+
+124
+00:04:14,084 --> 00:04:14,780
+the flu.
+
+125
+00:04:15,200 --> 00:04:17,108
+And being at the centre had a
+
+126
+00:04:17,108 --> 00:04:19,969
+cost, too. The connected students didn't just
+
+127
+00:04:19,969 --> 00:04:21,579
+hear about things first.
+
+128
+00:04:21,579 --> 00:04:23,248
+They caught things first.
+
+129
+00:04:23,668 --> 00:04:25,805
+The view from your couch isn't a
+
+130
+00:04:25,805 --> 00:04:27,392
+judgement of your life.
+
+131
+00:04:27,392 --> 00:04:29,162
+It's a view of the centre,
+
+132
+00:04:29,162 --> 00:04:30,200
+from the edge.
+
+133
+00:04:30,200 --> 00:04:32,459
+And nearly everyone is on the edge
+
+134
+00:04:32,459 --> 00:04:34,168
+of someone else's centre.
+
+135
+00:04:34,588 --> 00:04:36,960
+If stories like this make you think,
+
+136
+00:04:36,960 --> 00:04:39,635
+that's exactly what this channel is built
+
+137
+00:04:39,635 --> 00:04:40,791
+for. Stay close,
+
+138
+00:04:40,791 --> 00:04:43,770
+because the paradox goes further than friends.
+
+139
+00:04:44,670 --> 00:04:47,159
+That same Twitter study looked at the
+
+140
+00:04:47,159 --> 00:04:49,649
+emotional tone of what people posted.
+
+141
+00:04:49,649 --> 00:04:51,702
+And a second pattern appeared.
+
+142
+00:04:51,702 --> 00:04:54,627
+their friends, at least in what they shared.
+
+143
+00:04:54,627 --> 00:04:57,054
+their friends, at least in what they
+
+144
+00:04:57,474 --> 00:05:00,734
+The researchers called it the happiness paradox.
+
+145
+00:05:01,154 --> 00:05:03,108
+Now add one more finding.
+
+146
+00:05:03,108 --> 00:05:06,947
+Psychologists at Stanford asked students to estimate
+
+147
+00:05:06,947 --> 00:05:09,320
+how often their peers felt sad,
+
+148
+00:05:09,320 --> 00:05:10,925
+lonely, or rejected.
+
+149
+00:05:11,345 --> 00:05:14,570
+The students consistently underestimated it.
+
+150
+00:05:14,570 --> 00:05:17,519
+They believed other people felt bad less
+
+151
+00:05:17,519 --> 00:05:19,577
+often than they really did.
+
+152
+00:05:19,997 --> 00:05:22,534
+Think about the last time someone asked
+
+153
+00:05:22,534 --> 00:05:23,501
+how you were,
+
+154
+00:05:23,501 --> 00:05:24,467
+and you said:
+
+155
+00:05:24,467 --> 00:05:26,098
+fine. You weren't lying,
+
+156
+00:05:26,098 --> 00:05:27,850
+exactly. You were editing.
+
+157
+00:05:27,850 --> 00:05:29,239
+Everyone is editing.
+
+158
+00:05:29,659 --> 00:05:32,831
+And the ones who underestimated other people's
+
+159
+00:05:32,831 --> 00:05:35,355
+pain the most tended to be lonelier,
+
+160
+00:05:35,355 --> 00:05:38,138
+and less satisfied with their own lives.
+
+161
+00:05:38,558 --> 00:05:40,578
+Why do we get it so wrong?
+
+162
+00:05:40,578 --> 00:05:43,853
+Because sadness happens behind closed doors.
+
+163
+00:05:43,853 --> 00:05:45,176
+Joy gets posted.
+
+164
+00:05:45,176 --> 00:05:47,684
+Grief gets a quiet evening alone.
+
+165
+00:05:47,684 --> 00:05:49,635
+A promotion gets a photo.
+
+166
+00:05:50,055 --> 00:05:52,441
+So you're comparing your whole life,
+
+167
+00:05:52,441 --> 00:05:53,849
+the boring Tuesdays,
+
+168
+00:05:53,849 --> 00:05:54,889
+the three a.m.
+
+169
+00:05:54,889 --> 00:05:57,520
+worries, with the most connected people,
+
+170
+00:05:57,520 --> 00:05:59,600
+on their most shareable nights.
+
+171
+00:06:00,020 --> 00:06:01,709
+It's not a fair fight.
+
+172
+00:06:01,709 --> 00:06:03,803
+It was never designed to be.
+
+173
+00:06:04,703 --> 00:06:07,107
+But here's the twist hidden inside the
+
+174
+00:06:07,107 --> 00:06:09,570
+the one who knew everyone at the party?
+
+175
+00:06:09,570 --> 00:06:11,621
+the one who knew everyone at the
+
+176
+00:06:12,041 --> 00:06:13,476
+She has friends too.
+
+177
+00:06:13,476 --> 00:06:16,157
+And her friends include people even more
+
+178
+00:06:16,157 --> 00:06:17,716
+connected than she is.
+
+179
+00:06:17,716 --> 00:06:19,899
+The paradox doesn't stop at you.
+
+180
+00:06:19,899 --> 00:06:21,520
+It runs all the way up.
+
+181
+00:06:21,940 --> 00:06:24,785
+Which means that on some Saturday night,
+
+182
+00:06:24,785 --> 00:06:27,497
+like is scrolling past a photo of you.
+
+183
+00:06:27,497 --> 00:06:29,878
+like is scrolling past a photo of
+
+184
+00:06:30,298 --> 00:06:31,698
+Laughing at a table.
+
+185
+00:06:31,698 --> 00:06:33,220
+Standing on a rooftop.
+
+186
+00:06:33,220 --> 00:06:35,290
+Holding a coffee in good light.
+
+187
+00:06:35,710 --> 00:06:37,022
+And they're thinking:
+
+188
+00:06:37,022 --> 00:06:38,772
+everyone else figured it out.
+
+189
+00:06:39,192 --> 00:06:40,548
+There's an old line,
+
+190
+00:06:40,548 --> 00:06:43,439
+often credited to the philosopher Montesquieu.
+
+191
+00:06:43,439 --> 00:06:45,385
+If we only wanted to be happy,
+
+192
+00:06:45,385 --> 00:06:46,565
+it would be easy.
+
+193
+00:06:46,565 --> 00:06:48,511
+But we want to be happier than
+
+194
+00:06:48,511 --> 00:06:50,812
+other people. And that is difficult,
+
+195
+00:06:50,812 --> 00:06:53,171
+because we believe them to be happier
+
+196
+00:06:53,171 --> 00:06:54,174
+than they are.
+
+197
+00:06:55,074 --> 00:06:56,968
+So what do you actually do with
+
+198
+00:06:56,968 --> 00:06:59,641
+You need a different reading of the evidence.
+
+199
+00:06:59,641 --> 00:07:01,758
+You need a different reading of the
+
+200
+00:07:02,178 --> 00:07:04,494
+When the feed tells you everyone is
+
+201
+00:07:04,494 --> 00:07:06,748
+out, remember who the feed is made
+
+202
+00:07:06,748 --> 00:07:08,759
+of. The most connected people,
+
+203
+00:07:08,759 --> 00:07:10,709
+on their most visible nights.
+
+204
+00:07:11,129 --> 00:07:13,245
+Next time a story makes your chest
+
+205
+00:07:13,245 --> 00:07:14,903
+tighten, ask one question.
+
+206
+00:07:14,903 --> 00:07:17,476
+Or am I seeing their most connected night?
+
+207
+00:07:17,476 --> 00:07:19,649
+Or am I seeing their most connected
+
+208
+00:07:20,069 --> 00:07:22,465
+When you assume a friend is fine,
+
+209
+00:07:22,465 --> 00:07:26,325
+remember those students who underestimated their peers'
+
+210
+00:07:26,325 --> 00:07:28,921
+pain. Maybe send the message anyway.
+
+211
+00:07:29,341 --> 00:07:31,595
+Because the person at the centre of
+
+212
+00:07:31,595 --> 00:07:34,147
+everything might be the one feeling most
+
+213
+00:07:34,147 --> 00:07:35,393
+alone in the room.
+
+214
+00:07:35,813 --> 00:07:38,631
+And the evening you think you're wasting,
+
+215
+00:07:38,631 --> 00:07:39,720
+the quiet one,
+
+216
+00:07:39,720 --> 00:07:40,745
+on the couch,
+
+217
+00:07:40,745 --> 00:07:43,179
+is the evening almost everyone has,
+
+218
+00:07:43,179 --> 00:07:44,909
+and almost no one posts.
+
+219
+00:07:45,809 --> 00:07:46,716
+At the start,
+
+220
+00:07:46,716 --> 00:07:48,756
+I told you your friends have more
+
+221
+00:07:48,756 --> 00:07:49,889
+friends than you.
+
+222
+00:07:49,889 --> 00:07:51,363
+That's true. It's math.
+
+223
+00:07:51,783 --> 00:07:54,005
+But the conclusion you drew from it,
+
+224
+00:07:54,005 --> 00:07:55,259
+that you're behind,
+
+225
+00:07:55,259 --> 00:07:57,083
+that you're the one left out,
+
+226
+00:07:57,083 --> 00:07:58,793
+was never part of the math.
+
+227
+00:07:59,213 --> 00:08:01,380
+You weren't seeing a smaller life.
+
+228
+00:08:01,380 --> 00:08:03,663
+You were seeing the world from where
+
+229
+00:08:03,663 --> 00:08:06,474
+everyone stands. A little outside the centre,
+
+230
+00:08:06,474 --> 00:08:07,294
+looking in.
+
+231
+00:08:07,714 --> 00:08:10,420
+Somewhere tonight, someone is looking at your
+
+232
+00:08:10,420 --> 00:08:12,450
+life, and wishing it were theirs.
+
+233
+00:08:12,870 --> 00:08:14,344
+Tell me in the comments.
+
+234
+00:08:14,344 --> 00:08:16,145
+Who in your life seems to have
+
+235
+00:08:16,145 --> 00:08:17,346
+it all figured out?
+
+236
+00:08:17,346 --> 00:08:19,257
+And have you ever asked them how
+
+237
+00:08:19,257 --> 00:08:20,294
+they really are?
+
+238
+00:08:20,714 --> 00:08:22,700
+If this changed how you see your
+
+239
+00:08:22,700 --> 00:08:24,799
+feed, subscribe to The Quiet Mind.
+
+240
+00:08:24,799 --> 00:08:27,409
+why second place can feel worse than third.
+
+241
+00:08:27,409 --> 00:08:29,622
+why second place can feel worse than
+
