@@ -1,0 +1,1087 @@
+1
+00:00:00,080 --> 00:00:01,059
+Pennsylvania.
+
+2
+00:00:01,419 --> 00:00:02,592
+1951.
+
+3
+00:00:03,012 --> 00:00:04,770
+A college student walks into a
+
+4
+00:00:04,770 --> 00:00:05,707
+quiet classroom.
+
+5
+00:00:06,127 --> 00:00:08,502
+Seven other young men are already seated.
+
+6
+00:00:08,922 --> 00:00:10,619
+He takes one of the last chairs.
+
+7
+00:00:11,039 --> 00:00:12,100
+A card goes up.
+
+8
+00:00:12,520 --> 00:00:13,804
+One line on the left.
+
+9
+00:00:14,164 --> 00:00:15,585
+Three lines on the right.
+
+10
+00:00:16,005 --> 00:00:17,112
+Which one matches?
+
+11
+00:00:17,472 --> 00:00:18,402
+It's line C.
+
+12
+00:00:18,762 --> 00:00:19,926
+Anyone can see it.
+
+13
+00:00:20,346 --> 00:00:21,796
+The first man says, "A."
+
+14
+00:00:22,216 --> 00:00:23,762
+The second man says, "A."
+
+15
+00:00:24,182 --> 00:00:24,914
+The third.
+
+16
+00:00:25,274 --> 00:00:26,040
+The fourth.
+
+17
+00:00:26,460 --> 00:00:27,709
+All seven say "A."
+
+18
+00:00:28,129 --> 00:00:29,626
+Now every face in the room
+
+19
+00:00:29,626 --> 00:00:30,375
+turns to him.
+
+20
+00:00:30,795 --> 00:00:31,715
+What would you say?
+
+21
+00:00:32,135 --> 00:00:33,936
+In this experiment, three out of
+
+22
+00:00:33,936 --> 00:00:35,793
+four people gave the wrong answer
+
+23
+00:00:35,793 --> 00:00:36,581
+at least once.
+
+24
+00:00:37,001 --> 00:00:38,243
+They could see the truth.
+
+25
+00:00:38,603 --> 00:00:39,909
+They said something else.
+
+26
+00:00:40,329 --> 00:00:42,116
+But that's not the strangest part.
+
+27
+00:00:42,536 --> 00:00:44,336
+The scientist who ran it believed
+
+28
+00:00:44,336 --> 00:00:46,462
+it proved something very different from
+
+29
+00:00:46,462 --> 00:00:47,989
+what most of us were taught.
+
+30
+00:00:48,409 --> 00:00:50,034
+And there is one simple thing
+
+31
+00:00:50,034 --> 00:00:52,220
+that broke the spell almost completely.
+
+32
+00:00:52,640 --> 00:00:54,062
+By the end, you'll know what
+
+33
+00:00:54,062 --> 00:00:54,367
+it is.
+
+34
+00:00:55,167 --> 00:00:57,270
+To understand this test, start with
+
+35
+00:00:57,270 --> 00:00:58,232
+a boy in Poland.
+
+36
+00:00:58,652 --> 00:01:00,314
+His name was Solomon Asch.
+
+37
+00:01:00,734 --> 00:01:03,445
+He was born in Warsaw in 1907.
+
+38
+00:01:03,865 --> 00:01:05,957
+One spring night, his family gathered
+
+39
+00:01:05,957 --> 00:01:07,201
+for the Passover meal.
+
+40
+00:01:07,621 --> 00:01:09,095
+There was an extra glass of
+
+41
+00:01:09,095 --> 00:01:10,078
+wine on the table.
+
+42
+00:01:10,498 --> 00:01:11,836
+He asked who it was for.
+
+43
+00:01:12,256 --> 00:01:14,318
+For the prophet Elijah, he was told.
+
+44
+00:01:14,678 --> 00:01:16,681
+Elijah would visit and take a sip.
+
+45
+00:01:17,101 --> 00:01:18,482
+The boy watched the glass.
+
+46
+00:01:18,902 --> 00:01:20,272
+And he later said he thought
+
+47
+00:01:20,272 --> 00:01:21,446
+he saw the wine go down,
+
+48
+00:01:21,446 --> 00:01:22,130
+just a little.
+
+49
+00:01:22,550 --> 00:01:23,715
+Nobody drank it.
+
+50
+00:01:24,075 --> 00:01:25,492
+But everyone expected it.
+
+51
+00:01:25,852 --> 00:01:26,726
+So he saw it.
+
+52
+00:01:27,146 --> 00:01:29,332
+In 1920, his family moved to
+
+53
+00:01:29,332 --> 00:01:30,035
+New York.
+
+54
+00:01:30,455 --> 00:01:32,586
+He grew up to become a psychologist.
+
+55
+00:01:33,006 --> 00:01:35,697
+At Columbia University, he studied under
+
+56
+00:01:35,697 --> 00:01:38,052
+Max Wertheimer, one of the founders
+
+57
+00:01:38,052 --> 00:01:39,532
+of Gestalt psychology.
+
+58
+00:01:39,952 --> 00:01:41,346
+It was the study of how
+
+59
+00:01:41,346 --> 00:01:43,408
+the mind turns raw sensations into
+
+60
+00:01:43,408 --> 00:01:44,317
+whole pictures.
+
+61
+00:01:44,737 --> 00:01:46,614
+And that question never left him.
+
+62
+00:01:47,034 --> 00:01:48,199
+How much of what we see
+
+63
+00:01:48,199 --> 00:01:49,211
+comes from our eyes?
+
+64
+00:01:49,631 --> 00:01:50,986
+And how much comes from the
+
+65
+00:01:50,986 --> 00:01:51,840
+people around us?
+
+66
+00:01:52,640 --> 00:01:54,731
+By 1951, Asch was teaching at
+
+67
+00:01:54,731 --> 00:01:57,471
+Swarthmore College, near Philadelphia.
+
+68
+00:01:57,891 --> 00:01:59,396
+He built a test that looked
+
+69
+00:01:59,396 --> 00:02:00,176
+almost boring.
+
+70
+00:02:00,596 --> 00:02:02,459
+Fifty male students signed up for
+
+71
+00:02:02,459 --> 00:02:04,096
+what they thought was a study
+
+72
+00:02:04,096 --> 00:02:04,660
+of vision.
+
+73
+00:02:05,080 --> 00:02:06,368
+Each one sat with a group
+
+74
+00:02:06,368 --> 00:02:06,883
+of others.
+
+75
+00:02:07,303 --> 00:02:08,720
+The task never changed.
+
+76
+00:02:09,080 --> 00:02:10,028
+Look at a line.
+
+77
+00:02:10,388 --> 00:02:11,897
+Find its match among three.
+
+78
+00:02:12,317 --> 00:02:14,056
+Say your answer out loud, one
+
+79
+00:02:14,056 --> 00:02:14,476
+by one.
+
+80
+00:02:14,896 --> 00:02:16,098
+Here is the secret.
+
+81
+00:02:16,518 --> 00:02:18,364
+Only one person in the room
+
+82
+00:02:18,364 --> 00:02:19,801
+was a real volunteer.
+
+83
+00:02:20,221 --> 00:02:22,256
+Everyone else was an actor, working
+
+84
+00:02:22,256 --> 00:02:22,779
+for Asch.
+
+85
+00:02:23,199 --> 00:02:25,476
+And the real volunteer always answered
+
+86
+00:02:25,476 --> 00:02:26,255
+near the end.
+
+87
+00:02:26,675 --> 00:02:28,028
+There were eighteen rounds.
+
+88
+00:02:28,448 --> 00:02:30,016
+On six of them, the actors
+
+89
+00:02:30,016 --> 00:02:30,921
+told the truth.
+
+90
+00:02:31,341 --> 00:02:33,058
+On the other twelve, they all
+
+91
+00:02:33,058 --> 00:02:35,072
+gave the same wrong answer, calmly
+
+92
+00:02:35,072 --> 00:02:36,612
+and with total confidence.
+
+93
+00:02:37,032 --> 00:02:38,435
+How hard was the question?
+
+94
+00:02:38,855 --> 00:02:39,725
+Asch checked.
+
+95
+00:02:40,085 --> 00:02:41,611
+He gave the same cards to
+
+96
+00:02:41,611 --> 00:02:43,688
+thirty-seven people who sat alone.
+
+97
+00:02:44,108 --> 00:02:45,437
+They got it wrong less than
+
+98
+00:02:45,437 --> 00:02:46,619
+one percent of the time.
+
+99
+00:02:47,039 --> 00:02:48,748
+So this was not a hard test.
+
+100
+00:02:49,108 --> 00:02:50,424
+That was the whole point.
+
+101
+00:02:50,844 --> 00:02:52,476
+But watch what happened when the
+
+102
+00:02:52,476 --> 00:02:53,751
+room turned against them.
+
+103
+00:02:54,551 --> 00:02:56,642
+Before you judge them, imagine sitting
+
+104
+00:02:56,642 --> 00:02:57,413
+in that chair.
+
+105
+00:02:57,833 --> 00:02:59,472
+The first few rounds were easy.
+
+106
+00:02:59,832 --> 00:03:00,875
+Everyone agreed.
+
+107
+00:03:01,235 --> 00:03:02,319
+People relaxed.
+
+108
+00:03:02,739 --> 00:03:04,313
+Then, a few rounds in, the
+
+109
+00:03:04,313 --> 00:03:06,008
+actors chose a line that was
+
+110
+00:03:06,008 --> 00:03:06,856
+clearly wrong.
+
+111
+00:03:07,276 --> 00:03:09,368
+The volunteers reacted in ways you
+
+112
+00:03:09,368 --> 00:03:10,352
+can almost feel.
+
+113
+00:03:10,772 --> 00:03:12,169
+Some squinted at the card.
+
+114
+00:03:12,529 --> 00:03:13,738
+Some leaned forward.
+
+115
+00:03:14,158 --> 00:03:15,732
+Some stood up to look closer.
+
+116
+00:03:16,152 --> 00:03:18,147
+Some smiled awkwardly, as if they
+
+117
+00:03:18,147 --> 00:03:19,234
+had missed a joke.
+
+118
+00:03:19,654 --> 00:03:21,091
+Others went very quiet.
+
+119
+00:03:21,511 --> 00:03:23,310
+And then, often, they gave in.
+
+120
+00:03:23,730 --> 00:03:25,761
+Across the twelve trick rounds, the
+
+121
+00:03:25,761 --> 00:03:27,851
+volunteers went along with the wrong
+
+122
+00:03:27,851 --> 00:03:29,882
+answer about one third of the time.
+
+123
+00:03:30,302 --> 00:03:31,618
+Three out of four of them
+
+124
+00:03:31,618 --> 00:03:32,723
+did it at least once.
+
+125
+00:03:33,143 --> 00:03:34,903
+About one in four never gave
+
+126
+00:03:34,903 --> 00:03:35,532
+in at all.
+
+127
+00:03:35,952 --> 00:03:38,061
+Afterwards, Asch told them the truth
+
+128
+00:03:38,061 --> 00:03:38,881
+and asked why.
+
+129
+00:03:39,301 --> 00:03:40,948
+Very few said they actually saw
+
+130
+00:03:40,948 --> 00:03:42,117
+the lines differently.
+
+131
+00:03:42,537 --> 00:03:44,575
+Some said they started doubting themselves.
+
+132
+00:03:44,935 --> 00:03:46,385
+Maybe the group knew something.
+
+133
+00:03:46,805 --> 00:03:48,322
+But most said something simpler.
+
+134
+00:03:48,742 --> 00:03:49,841
+They knew the answer.
+
+135
+00:03:50,201 --> 00:03:51,925
+They just didn't want to stand out.
+
+136
+00:03:52,345 --> 00:03:53,838
+They didn't want to look foolish.
+
+137
+00:03:54,198 --> 00:03:55,329
+Or ruin the study.
+
+138
+00:03:55,689 --> 00:03:56,996
+Or be the odd one out.
+
+139
+00:03:57,416 --> 00:04:00,077
+Asch sorted their explanations into three kinds.
+
+140
+00:04:00,497 --> 00:04:01,865
+A few truly saw the lines
+
+141
+00:04:01,865 --> 00:04:02,741
+the group's way.
+
+142
+00:04:03,101 --> 00:04:04,597
+Their perception had changed.
+
+143
+00:04:05,017 --> 00:04:07,261
+Others decided their own judgment must
+
+144
+00:04:07,261 --> 00:04:07,792
+be wrong.
+
+145
+00:04:08,212 --> 00:04:09,708
+But the biggest group saw the
+
+146
+00:04:09,708 --> 00:04:11,359
+right line clearly, and said the
+
+147
+00:04:11,359 --> 00:04:12,236
+wrong one anyway.
+
+148
+00:04:12,656 --> 00:04:14,219
+That's the part that should make
+
+149
+00:04:14,219 --> 00:04:14,707
+us uneasy.
+
+150
+00:04:15,127 --> 00:04:16,811
+The pressure wasn't in their eyes.
+
+151
+00:04:17,171 --> 00:04:18,335
+It was in the moment they
+
+152
+00:04:18,335 --> 00:04:18,940
+had to speak.
+
+153
+00:04:19,740 --> 00:04:21,293
+If stories like this make you
+
+154
+00:04:21,293 --> 00:04:23,328
+look at yourself a little differently,
+
+155
+00:04:23,328 --> 00:04:25,417
+this channel is built for exactly that.
+
+156
+00:04:26,217 --> 00:04:27,508
+But Asch wasn't finished.
+
+157
+00:04:27,868 --> 00:04:29,615
+He wanted to find the breaking point.
+
+158
+00:04:30,415 --> 00:04:31,667
+So he changed the room.
+
+159
+00:04:32,087 --> 00:04:33,769
+First, the size of the crowd.
+
+160
+00:04:34,189 --> 00:04:35,833
+With just one actor giving a
+
+161
+00:04:35,833 --> 00:04:38,122
+wrong answer, almost no one went along.
+
+162
+00:04:38,482 --> 00:04:39,714
+About three percent.
+
+163
+00:04:40,134 --> 00:04:41,726
+With two actors, it rose to
+
+164
+00:04:41,726 --> 00:04:43,142
+around thirteen percent.
+
+165
+00:04:43,562 --> 00:04:45,241
+With three, it jumped to around
+
+166
+00:04:45,241 --> 00:04:45,675
+a third.
+
+167
+00:04:46,095 --> 00:04:48,213
+After that, adding more people barely
+
+168
+00:04:48,213 --> 00:04:49,185
+changed anything.
+
+169
+00:04:49,605 --> 00:04:51,346
+Three voices were enough to make
+
+170
+00:04:51,346 --> 00:04:51,782
+a crowd.
+
+171
+00:04:52,202 --> 00:04:53,906
+Asch also made the lines more
+
+172
+00:04:53,906 --> 00:04:55,727
+alike, so the answer was harder
+
+173
+00:04:55,727 --> 00:04:56,138
+to see.
+
+174
+00:04:56,558 --> 00:04:57,806
+Going along rose.
+
+175
+00:04:58,226 --> 00:04:59,498
+The less sure we are, the
+
+176
+00:04:59,498 --> 00:05:00,820
+more we lean on the crowd.
+
+177
+00:05:01,240 --> 00:05:02,677
+Then he tried something else.
+
+178
+00:05:03,097 --> 00:05:04,928
+He let the volunteer write the
+
+179
+00:05:04,928 --> 00:05:07,003
+answer down in private, instead of
+
+180
+00:05:07,003 --> 00:05:08,162
+saying it out loud.
+
+181
+00:05:08,582 --> 00:05:10,147
+Going along dropped sharply.
+
+182
+00:05:10,567 --> 00:05:12,623
+So many people weren't confused at all.
+
+183
+00:05:12,983 --> 00:05:14,456
+They were afraid of being heard.
+
+184
+00:05:14,876 --> 00:05:17,018
+And then came the most important version.
+
+185
+00:05:17,438 --> 00:05:19,038
+Asch told just one actor to
+
+186
+00:05:19,038 --> 00:05:21,407
+break ranks and give the correct answer.
+
+187
+00:05:21,827 --> 00:05:22,717
+One person.
+
+188
+00:05:23,077 --> 00:05:23,763
+That's all.
+
+189
+00:05:24,183 --> 00:05:26,003
+Going along with the wrong group
+
+190
+00:05:26,003 --> 00:05:27,538
+fell from about a third, to
+
+191
+00:05:27,538 --> 00:05:28,676
+around five percent.
+
+192
+00:05:29,096 --> 00:05:31,243
+One honest voice gave everyone else
+
+193
+00:05:31,243 --> 00:05:33,391
+permission to trust their own eyes.
+
+194
+00:05:34,391 --> 00:05:35,417
+Here's the twist.
+
+195
+00:05:35,837 --> 00:05:37,654
+For decades, this study has been
+
+196
+00:05:37,654 --> 00:05:39,699
+told as proof that people are sheep.
+
+197
+00:05:40,119 --> 00:05:41,721
+But Asch didn't see it that way.
+
+198
+00:05:42,141 --> 00:05:43,463
+Look at the numbers again.
+
+199
+00:05:43,883 --> 00:05:46,505
+Even under pressure, most answers were correct.
+
+200
+00:05:46,925 --> 00:05:48,770
+And remember, one in four never
+
+201
+00:05:48,770 --> 00:05:49,662
+gave in at all.
+
+202
+00:05:50,022 --> 00:05:51,053
+Not even once.
+
+203
+00:05:51,473 --> 00:05:53,202
+For every time a volunteer went
+
+204
+00:05:53,202 --> 00:05:55,043
+along, there were about two times
+
+205
+00:05:55,043 --> 00:05:56,325
+they held their ground.
+
+206
+00:05:56,745 --> 00:05:59,490
+Asch wrote that independence, the ability
+
+207
+00:05:59,490 --> 00:06:01,298
+to rise above the crowd, is
+
+208
+00:06:01,298 --> 00:06:03,039
+also open to human beings.
+
+209
+00:06:03,459 --> 00:06:05,394
+He wasn't only measuring how we bend.
+
+210
+00:06:05,814 --> 00:06:07,323
+He was showing that we can stand.
+
+211
+00:06:08,123 --> 00:06:10,293
+More than fifty years later, scientists
+
+212
+00:06:10,293 --> 00:06:11,962
+looked inside the brain to see
+
+213
+00:06:11,962 --> 00:06:13,519
+what happens in that moment.
+
+214
+00:06:13,939 --> 00:06:15,899
+In 2005, a team at Emory
+
+215
+00:06:15,899 --> 00:06:18,758
+University led by Gregory Berns put
+
+216
+00:06:18,758 --> 00:06:21,208
+volunteers in a brain scanner.
+
+217
+00:06:21,628 --> 00:06:23,332
+They had to judge whether two
+
+218
+00:06:23,332 --> 00:06:25,388
+3D shapes matched, while seeing the
+
+219
+00:06:25,388 --> 00:06:26,504
+answers of a group.
+
+220
+00:06:26,924 --> 00:06:28,648
+When the group was wrong, people
+
+221
+00:06:28,648 --> 00:06:30,641
+went along about forty-one percent of
+
+222
+00:06:30,641 --> 00:06:31,125
+the time.
+
+223
+00:06:31,545 --> 00:06:33,029
+Here's a strange detail.
+
+224
+00:06:33,389 --> 00:06:35,039
+When a computer gave the same
+
+225
+00:06:35,039 --> 00:06:37,258
+wrong answers, people followed it less.
+
+226
+00:06:37,618 --> 00:06:39,101
+About thirty-two percent.
+
+227
+00:06:39,521 --> 00:06:41,061
+A crowd of people pulled harder
+
+228
+00:06:41,061 --> 00:06:41,806
+than a machine.
+
+229
+00:06:42,226 --> 00:06:44,001
+And when they did, brain areas
+
+230
+00:06:44,001 --> 00:06:46,310
+linked to vision and space were active.
+
+231
+00:06:46,730 --> 00:06:48,491
+Not just areas for decisions.
+
+232
+00:06:48,911 --> 00:06:50,565
+The group may have changed what
+
+233
+00:06:50,565 --> 00:06:52,378
+they saw, not just what they said.
+
+234
+00:06:52,798 --> 00:06:54,218
+And the ones who stood alone?
+
+235
+00:06:54,638 --> 00:06:56,874
+They showed activity in the amygdala,
+
+236
+00:06:56,874 --> 00:06:58,325
+a part of the brain tied
+
+237
+00:06:58,325 --> 00:06:59,413
+to strong emotion.
+
+238
+00:06:59,833 --> 00:07:02,299
+Standing alone doesn't just feel uncomfortable.
+
+239
+00:07:02,659 --> 00:07:04,102
+Your brain treats it as a
+
+240
+00:07:04,102 --> 00:07:04,622
+big deal.
+
+241
+00:07:05,042 --> 00:07:06,794
+Remember the boy and the glass
+
+242
+00:07:06,794 --> 00:07:07,261
+of wine?
+
+243
+00:07:07,681 --> 00:07:09,424
+Maybe he really did see it move.
+
+244
+00:07:10,224 --> 00:07:11,481
+So what breaks the spell?
+
+245
+00:07:11,901 --> 00:07:13,094
+Not courage alone.
+
+246
+00:07:13,454 --> 00:07:14,616
+Not intelligence.
+
+247
+00:07:15,036 --> 00:07:16,083
+One other person.
+
+248
+00:07:16,503 --> 00:07:18,188
+Think about the last meeting where
+
+249
+00:07:18,188 --> 00:07:19,030
+you stayed quiet.
+
+250
+00:07:19,450 --> 00:07:20,889
+The group chat where you agreed
+
+251
+00:07:20,889 --> 00:07:22,466
+with something you didn't believe.
+
+252
+00:07:22,886 --> 00:07:24,447
+The moment you saw line C,
+
+253
+00:07:24,447 --> 00:07:25,107
+and said A.
+
+254
+00:07:25,527 --> 00:07:26,804
+You don't have to be the
+
+255
+00:07:26,804 --> 00:07:28,560
+hero who stands against everyone.
+
+256
+00:07:28,980 --> 00:07:30,201
+You only have to be the
+
+257
+00:07:30,201 --> 00:07:30,891
+second voice.
+
+258
+00:07:31,311 --> 00:07:33,177
+Because the moment you speak the
+
+259
+00:07:33,177 --> 00:07:35,044
+truth, someone else in that room
+
+260
+00:07:35,044 --> 00:07:36,968
+can finally trust their own eyes.
+
+261
+00:07:37,768 --> 00:07:39,524
+So here's my question for you.
+
+262
+00:07:39,884 --> 00:07:41,188
+When was the last time you
+
+263
+00:07:41,188 --> 00:07:42,392
+said A, when you knew it
+
+264
+00:07:42,392 --> 00:07:42,693
+was C?
+
+265
+00:07:43,053 --> 00:07:44,215
+Tell me in the comments.
+
+266
+00:07:44,635 --> 00:07:46,257
+If you want more true stories
+
+267
+00:07:46,257 --> 00:07:48,662
+about how the mind really works, subscribe.
+
+268
+00:07:49,022 --> 00:07:50,551
+There's a new one every day.
+
+269
+00:07:50,971 --> 00:07:52,940
+And watch next: the Robbers Cave
+
+270
+00:07:52,940 --> 00:07:56,079
+experiment, where scientists turned twenty-two boys
+
+271
+00:07:56,079 --> 00:07:58,110
+into enemies, and then found what
+
+272
+00:07:58,110 --> 00:07:59,587
+made them friends again.
